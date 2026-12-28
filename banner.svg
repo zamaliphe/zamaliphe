@@ -1,14 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 240" width="1280" height="240" role="img" aria-label="Mohamed Tawfik Amin, Senior PHP / Laravel / Magento 2 Engineer, Cairo, Egypt, available for remote work">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" width="1280" height="200" role="img" aria-label="Mohamed Tawfik Amin, Senior PHP / Laravel / Magento 2 Engineer, Cairo, Egypt, available for remote work">
   <title>Mohamed Tawfik Amin - Senior PHP / Laravel / Magento 2 Engineer</title>
-  <rect width="1280" height="240" fill="#0B1220"/>
-  <rect width="8" height="240" fill="#1D4ED8"/>
+  <rect width="1280" height="200" fill="#0B1220"/>
+  <rect width="8" height="200" fill="#1D4ED8"/>
   <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-    <text x="72" y="96" font-size="52" font-weight="600" fill="#F1F5F9" letter-spacing="-0.8">Mohamed Tawfik Amin</text>
-    <text x="72" y="140" font-size="24" fill="#94A3B8">Senior PHP / Laravel / Magento 2 Engineer</text>
-    <text x="72" y="176" font-size="18" fill="#64748B">Cairo, Egypt &#183; available for remote work</text>
-  </g>
-  <g font-family="SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="14" fill="#475569">
-    <text x="72" y="216">PHP since 2005</text>
-    <text x="1208" y="216" text-anchor="end">github.com/zamaliphe</text>
+    <text x="72" y="88" font-size="52" font-weight="600" fill="#F1F5F9" letter-spacing="-0.8">Mohamed Tawfik Amin</text>
+    <text x="72" y="130" font-size="24" fill="#94A3B8">Senior PHP / Laravel / Magento 2 Engineer</text>
+    <text x="72" y="166" font-size="18" fill="#64748B">Cairo, Egypt &#183; PHP since 2005 &#183; available for remote work</text>
   </g>
 </svg>
