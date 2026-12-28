@@ -1,16 +1,25 @@
-## Hi there 👋
+# Mohamed Tawfik Amin
 
-<!--
-**zamaliphe/zamaliphe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior PHP engineer based in Cairo, Egypt. Working in PHP since 2005.
 
-Here are some ideas to get you started:
+**What I work with**
+- PHP, Laravel, FilamentPHP
+- Magento 2 / Adobe Commerce since 2016: modules, checkout and payment integrations, upgrades
+- CakePHP
+- MySQL, Redis
+- Docker, Linux, Nginx, Apache
+- PHPUnit, and full-cycle browser-based automated testing for Magento stores
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Recent client work**
+- SeoAi (2026), Tochat.be: Laravel and FilamentPHP application work.
+- Social (2026), Tochat.be: Laravel work on a social media scheduling platform.
+
+Both are client projects, not my own products, and the code is in private repositories.
+
+**Availability**
+Remote contract or full-time work.
+
+**Elsewhere**
+- LinkedIn: https://linkedin.com/in/zamaliphe
+
+The repository pinned here is a Magento 2 sample module I wrote in 2021. Most of my work is client work and is not public.
