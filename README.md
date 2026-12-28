@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg?v=3" alt="Mohamed Tawfik Amin - Senior PHP / Laravel / Magento 2 Engineer, Cairo, Egypt" width="100%" />
+  <img src="profile-banner.svg" alt="Mohamed Tawfik Amin - Senior PHP / Laravel / Magento 2 Engineer, Cairo, Egypt" width="100%" />
 </p>
 
 <p align="center">
