@@ -17,6 +17,7 @@ Senior PHP engineer based in Cairo, Egypt. Working in PHP since 2005.
 Both are client projects, not my own products, and the code is in private repositories.
 
 **Availability**
+
 Remote contract or full-time work.
 
 **Elsewhere**
