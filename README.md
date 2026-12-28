@@ -1,26 +1,21 @@
-# Mohamed Tawfik Amin
+### Mohamed Tawfik Amin
 
-Senior PHP engineer based in Cairo, Egypt. Working in PHP since 2005.
+Senior PHP engineer in Cairo, Egypt. Working in PHP since 2005, mostly Laravel and Magento 2 / Adobe Commerce.
 
-**What I work with**
-- PHP, Laravel, FilamentPHP
-- Magento 2 / Adobe Commerce since 2016: modules, checkout and payment integrations, upgrades
-- CakePHP
-- MySQL, Redis
-- Docker, Linux, Nginx, Apache
-- PHPUnit, and full-cycle browser-based automated testing for Magento stores
+PHP · Laravel · Magento 2 / Adobe Commerce · CakePHP · MySQL · Redis · Docker · Linux · Nginx · PHPUnit
 
-**Recent client work**
-- SeoAi (2026), Tochat.be: Laravel and FilamentPHP application work.
-- Social (2026), Tochat.be: Laravel work on a social media scheduling platform.
+**What I build**
 
-Both are client projects, not my own products, and the code is in private repositories.
+- Laravel applications: backend work, FilamentPHP admin panels, third-party integrations
+- Magento 2 / Adobe Commerce: custom modules, checkout and payment integrations, upgrades
+- Test automation: full-cycle browser-based automated testing for Magento stores
 
-**Availability**
+**Selected work**
 
-Remote contract or full-time work.
+- **SeoAi** (2026) — Laravel and FilamentPHP application work. Client work at Tochat.be, private repository.
+- **Social** (2026) — Laravel work on a social media scheduling platform. Client work at Tochat.be, private repository.
+- **MagentoDevcodetest** (2021) — a small set of Magento 2 modules from a development code test. Pinned below.
 
-**Elsewhere**
-- LinkedIn: https://linkedin.com/in/zamaliphe
+**Available** for remote contract or full-time work, from Cairo.
 
-The repository pinned here is a Magento 2 sample module I wrote in 2021. Most of my work is client work and is not public.
+[LinkedIn](https://linkedin.com/in/zamaliphe)
